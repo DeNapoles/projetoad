@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T13:42:33.184Z",
+  "generated_at": "2026-11-28T21:20:26.323Z",
   "eur_huf_rate": 369.73,
   "stores": [
     {
@@ -16,21 +16,7 @@
       "refunded_today": 0,
       "refund_count_today": 0,
       "avg_fulfillment_hours": null,
-      "alerts": [
-        {
-          "type": "unfulfilled_orders",
-          "severity": "high",
-          "count": 1,
-          "count_severe": 1,
-          "message": "1 encomenda por cumprir (1 há mais de 48h)",
-          "examples": [
-            {
-              "number": 1513,
-              "hours": 189
-            }
-          ]
-        }
-      ],
+      "alerts": [],
       "top_products": [],
       "campaigns_by_range": {
         "today": [],
