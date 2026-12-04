@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-03T10:30:37.635Z",
-  "eur_huf_rate": 368.83,
+  "generated_at": "2026-12-04T07:13:24.304Z",
+  "eur_huf_rate": 369.48,
   "stores": [
     {
       "id": "arany_luna",
@@ -27,10 +27,6 @@
       "ads_spend_total": 0,
       "ads_revenue_attributed": 0,
       "revenue_history": [
-        {
-          "date": "2026-11-04",
-          "revenue": 0
-        },
         {
           "date": "2026-11-05",
           "revenue": 0
@@ -145,6 +141,10 @@
         },
         {
           "date": "2026-12-03",
+          "revenue": 0
+        },
+        {
+          "date": "2026-12-04",
           "revenue": 0
         }
       ]
