@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T21:26:27.013Z",
+  "generated_at": "2026-12-08T07:10:51.491Z",
   "eur_huf_rate": 369.35,
   "stores": [
     {
@@ -27,10 +27,6 @@
       "ads_spend_total": 0,
       "ads_revenue_attributed": 0,
       "revenue_history": [
-        {
-          "date": "2026-11-08",
-          "revenue": 87376
-        },
         {
           "date": "2026-11-09",
           "revenue": 0
@@ -145,6 +141,10 @@
         },
         {
           "date": "2026-12-07",
+          "revenue": 0
+        },
+        {
+          "date": "2026-12-08",
           "revenue": 0
         }
       ]
