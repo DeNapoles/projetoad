@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T22:55:13.988Z",
+  "generated_at": "2026-12-13T09:49:56.725Z",
   "eur_huf_rate": 368.43,
   "stores": [
     {
@@ -26,7 +26,7 @@
           "examples": [
             {
               "number": 1516,
-              "hours": 100
+              "hours": 111
             }
           ]
         }
@@ -41,10 +41,6 @@
       "ads_spend_total": 0,
       "ads_revenue_attributed": 0,
       "revenue_history": [
-        {
-          "date": "2026-11-13",
-          "revenue": 0
-        },
         {
           "date": "2026-11-14",
           "revenue": 0
@@ -159,6 +155,10 @@
         },
         {
           "date": "2026-12-12",
+          "revenue": 0
+        },
+        {
+          "date": "2026-12-13",
           "revenue": 0
         }
       ]
