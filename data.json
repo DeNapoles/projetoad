@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T01:23:34.196Z",
-  "eur_huf_rate": 368.43,
+  "generated_at": "2026-12-14T15:52:28.352Z",
+  "eur_huf_rate": 368.15,
   "stores": [
     {
       "id": "arany_luna",
@@ -9,10 +9,10 @@
       "currency": "HUF",
       "active": true,
       "profit_margin_pct": 30,
-      "revenue_today": 0,
-      "revenue_avg7d": 2284.285714285714,
-      "orders_today": 0,
-      "aov": null,
+      "revenue_today": 16191,
+      "revenue_avg7d": 4597.285714285715,
+      "orders_today": 1,
+      "aov": 16191,
       "refunded_today": 0,
       "refund_count_today": 0,
       "avg_fulfillment_hours": null,
@@ -26,12 +26,18 @@
           "examples": [
             {
               "number": 1516,
-              "hours": 126
+              "hours": 141
             }
           ]
         }
       ],
-      "top_products": [],
+      "top_products": [
+        {
+          "name": "Luna | Macskamintás szennyeskosár",
+          "quantity": 1,
+          "revenue": 17990
+        }
+      ],
       "campaigns_by_range": {
         "today": [],
         "yesterday": [],
@@ -159,7 +165,7 @@
         },
         {
           "date": "2026-12-14",
-          "revenue": 0
+          "revenue": 16191
         }
       ]
     },
