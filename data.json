@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T15:52:28.352Z",
+  "generated_at": "2026-12-15T12:15:58.160Z",
   "eur_huf_rate": 368.15,
   "stores": [
     {
@@ -9,10 +9,10 @@
       "currency": "HUF",
       "active": true,
       "profit_margin_pct": 30,
-      "revenue_today": 16191,
-      "revenue_avg7d": 4597.285714285715,
-      "orders_today": 1,
-      "aov": 16191,
+      "revenue_today": 40473,
+      "revenue_avg7d": 8094.857142857143,
+      "orders_today": 2,
+      "aov": 20236.5,
       "refunded_today": 0,
       "refund_count_today": 0,
       "avg_fulfillment_hours": null,
@@ -20,22 +20,36 @@
         {
           "type": "unfulfilled_orders",
           "severity": "high",
-          "count": 1,
+          "count": 2,
           "count_severe": 1,
-          "message": "1 encomenda por cumprir (1 há mais de 48h)",
+          "message": "2 encomendas por cumprir (1 há mais de 48h)",
           "examples": [
             {
               "number": 1516,
-              "hours": 141
+              "hours": 161
+            },
+            {
+              "number": 1517,
+              "hours": 26
             }
           ]
         }
       ],
       "top_products": [
         {
-          "name": "Luna | Macskamintás szennyeskosár",
+          "name": "Steppelt díszpárnahuzat - Mancsnyomok rétje",
           "quantity": 1,
-          "revenue": 17990
+          "revenue": 14990
+        },
+        {
+          "name": "Fényes macska táska",
+          "quantity": 1,
+          "revenue": 14990
+        },
+        {
+          "name": "Alvó macska steppelt bevásárlótáska",
+          "quantity": 1,
+          "revenue": 14990
         }
       ],
       "campaigns_by_range": {
@@ -47,10 +61,6 @@
       "ads_spend_total": 0,
       "ads_revenue_attributed": 0,
       "revenue_history": [
-        {
-          "date": "2026-11-15",
-          "revenue": 0
-        },
         {
           "date": "2026-11-16",
           "revenue": 0
@@ -166,6 +176,10 @@
         {
           "date": "2026-12-14",
           "revenue": 16191
+        },
+        {
+          "date": "2026-12-15",
+          "revenue": 40473
         }
       ]
     },
