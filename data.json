@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T16:37:51.599Z",
+  "generated_at": "2026-12-16T23:14:09.617Z",
   "eur_huf_rate": 367.48,
   "stores": [
     {
@@ -20,29 +20,25 @@
         {
           "type": "unfulfilled_orders",
           "severity": "high",
-          "count": 5,
-          "count_severe": 2,
-          "message": "5 encomendas por cumprir (2 há mais de 48h)",
+          "count": 4,
+          "count_severe": 1,
+          "message": "4 encomendas por cumprir (1 há mais de 48h)",
           "examples": [
             {
-              "number": 1516,
-              "hours": 190
-            },
-            {
               "number": 1517,
-              "hours": 54
+              "hours": 61
             },
             {
               "number": 1518,
-              "hours": 30
+              "hours": 37
             },
             {
               "number": 1519,
-              "hours": 29
+              "hours": 35
             },
             {
               "number": 1520,
-              "hours": 25
+              "hours": 32
             }
           ]
         }
@@ -57,10 +53,6 @@
       "ads_spend_total": 0,
       "ads_revenue_attributed": 0,
       "revenue_history": [
-        {
-          "date": "2026-11-17",
-          "revenue": 0
-        },
         {
           "date": "2026-11-18",
           "revenue": 0
@@ -175,6 +167,10 @@
         },
         {
           "date": "2026-12-16",
+          "revenue": 0
+        },
+        {
+          "date": "2026-12-17",
           "revenue": 0
         }
       ]
