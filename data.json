@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-15T12:15:58.160Z",
-  "eur_huf_rate": 368.15,
+  "generated_at": "2026-12-16T05:57:49.110Z",
+  "eur_huf_rate": 368.45,
   "stores": [
     {
       "id": "arany_luna",
@@ -9,10 +9,10 @@
       "currency": "HUF",
       "active": true,
       "profit_margin_pct": 30,
-      "revenue_today": 40473,
-      "revenue_avg7d": 8094.857142857143,
-      "orders_today": 2,
-      "aov": 20236.5,
+      "revenue_today": 0,
+      "revenue_avg7d": 17047.285714285714,
+      "orders_today": 0,
+      "aov": null,
       "refunded_today": 0,
       "refund_count_today": 0,
       "avg_fulfillment_hours": null,
@@ -26,32 +26,16 @@
           "examples": [
             {
               "number": 1516,
-              "hours": 161
+              "hours": 179
             },
             {
               "number": 1517,
-              "hours": 26
+              "hours": 44
             }
           ]
         }
       ],
-      "top_products": [
-        {
-          "name": "Steppelt díszpárnahuzat - Mancsnyomok rétje",
-          "quantity": 1,
-          "revenue": 14990
-        },
-        {
-          "name": "Fényes macska táska",
-          "quantity": 1,
-          "revenue": 14990
-        },
-        {
-          "name": "Alvó macska steppelt bevásárlótáska",
-          "quantity": 1,
-          "revenue": 14990
-        }
-      ],
+      "top_products": [],
       "campaigns_by_range": {
         "today": [],
         "yesterday": [],
@@ -61,10 +45,6 @@
       "ads_spend_total": 0,
       "ads_revenue_attributed": 0,
       "revenue_history": [
-        {
-          "date": "2026-11-16",
-          "revenue": 0
-        },
         {
           "date": "2026-11-17",
           "revenue": 0
@@ -180,6 +160,10 @@
         {
           "date": "2026-12-15",
           "revenue": 40473
+        },
+        {
+          "date": "2026-12-16",
+          "revenue": 0
         }
       ]
     },
