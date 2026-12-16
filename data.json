@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-16T05:57:49.110Z",
-  "eur_huf_rate": 368.45,
+  "generated_at": "2026-12-16T16:37:51.599Z",
+  "eur_huf_rate": 367.48,
   "stores": [
     {
       "id": "arany_luna",
@@ -20,17 +20,29 @@
         {
           "type": "unfulfilled_orders",
           "severity": "high",
-          "count": 2,
-          "count_severe": 1,
-          "message": "2 encomendas por cumprir (1 há mais de 48h)",
+          "count": 5,
+          "count_severe": 2,
+          "message": "5 encomendas por cumprir (2 há mais de 48h)",
           "examples": [
             {
               "number": 1516,
-              "hours": 179
+              "hours": 190
             },
             {
               "number": 1517,
-              "hours": 44
+              "hours": 54
+            },
+            {
+              "number": 1518,
+              "hours": 30
+            },
+            {
+              "number": 1519,
+              "hours": 29
+            },
+            {
+              "number": 1520,
+              "hours": 25
             }
           ]
         }
