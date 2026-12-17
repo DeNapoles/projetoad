@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T20:29:52.893Z",
+  "generated_at": "2026-12-17T23:46:08.935Z",
   "eur_huf_rate": 365.68,
   "stores": [
     {
@@ -9,10 +9,10 @@
       "currency": "HUF",
       "active": true,
       "profit_margin_pct": 30,
-      "revenue_today": 25483,
+      "revenue_today": 0,
       "revenue_avg7d": 20687.714285714286,
-      "orders_today": 1,
-      "aov": 25483,
+      "orders_today": 0,
+      "aov": null,
       "refunded_today": 0,
       "refund_count_today": 0,
       "avg_fulfillment_hours": null,
@@ -26,30 +26,24 @@
           "examples": [
             {
               "number": 1517,
-              "hours": 82
+              "hours": 86
             },
             {
               "number": 1518,
-              "hours": 58
+              "hours": 62
             },
             {
               "number": 1519,
-              "hours": 56
+              "hours": 60
             },
             {
               "number": 1520,
-              "hours": 53
+              "hours": 56
             }
           ]
         }
       ],
-      "top_products": [
-        {
-          "name": "Camilla | Kézműves, laza fazonú táska",
-          "quantity": 2,
-          "revenue": 29980
-        }
-      ],
+      "top_products": [],
       "campaigns_by_range": {
         "today": [],
         "yesterday": [],
@@ -59,10 +53,6 @@
       "ads_spend_total": 0,
       "ads_revenue_attributed": 0,
       "revenue_history": [
-        {
-          "date": "2026-11-18",
-          "revenue": 0
-        },
         {
           "date": "2026-11-19",
           "revenue": 0
@@ -178,6 +168,10 @@
         {
           "date": "2026-12-17",
           "revenue": 25483
+        },
+        {
+          "date": "2026-12-18",
+          "revenue": 0
         }
       ]
     },
