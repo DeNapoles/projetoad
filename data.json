@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-17T09:49:59.197Z",
-  "eur_huf_rate": 367.48,
+  "generated_at": "2026-12-17T16:06:02.945Z",
+  "eur_huf_rate": 365.68,
   "stores": [
     {
       "id": "arany_luna",
@@ -9,10 +9,10 @@
       "currency": "HUF",
       "active": true,
       "profit_margin_pct": 30,
-      "revenue_today": 0,
-      "revenue_avg7d": 17047.285714285714,
-      "orders_today": 0,
-      "aov": null,
+      "revenue_today": 25483,
+      "revenue_avg7d": 20687.714285714286,
+      "orders_today": 1,
+      "aov": 25483,
       "refunded_today": 0,
       "refund_count_today": 0,
       "avg_fulfillment_hours": null,
@@ -21,29 +21,35 @@
           "type": "unfulfilled_orders",
           "severity": "high",
           "count": 4,
-          "count_severe": 1,
-          "message": "4 encomendas por cumprir (1 há mais de 48h)",
+          "count_severe": 4,
+          "message": "4 encomendas por cumprir (4 há mais de 48h)",
           "examples": [
             {
               "number": 1517,
-              "hours": 72
+              "hours": 78
             },
             {
               "number": 1518,
-              "hours": 48
+              "hours": 54
             },
             {
               "number": 1519,
-              "hours": 46
+              "hours": 52
             },
             {
               "number": 1520,
-              "hours": 42
+              "hours": 49
             }
           ]
         }
       ],
-      "top_products": [],
+      "top_products": [
+        {
+          "name": "Camilla | Kézműves, laza fazonú táska",
+          "quantity": 2,
+          "revenue": 29980
+        }
+      ],
       "campaigns_by_range": {
         "today": [],
         "yesterday": [],
@@ -171,7 +177,7 @@
         },
         {
           "date": "2026-12-17",
-          "revenue": 0
+          "revenue": 25483
         }
       ]
     },
