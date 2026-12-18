@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-18T19:52:45.589Z",
-  "eur_huf_rate": 365.68,
+  "generated_at": "2026-12-18T23:10:27.947Z",
+  "eur_huf_rate": 365.7,
   "stores": [
     {
       "id": "arany_luna",
@@ -9,10 +9,10 @@
       "currency": "HUF",
       "active": true,
       "profit_margin_pct": 30,
-      "revenue_today": 13990,
+      "revenue_today": 0,
       "revenue_avg7d": 22686.285714285714,
-      "orders_today": 1,
-      "aov": 13990,
+      "orders_today": 0,
+      "aov": null,
       "refunded_today": 0,
       "refund_count_today": 0,
       "avg_fulfillment_hours": null,
@@ -26,34 +26,28 @@
           "examples": [
             {
               "number": 1517,
-              "hours": 106
+              "hours": 109
             },
             {
               "number": 1518,
-              "hours": 82
+              "hours": 85
             },
             {
               "number": 1519,
-              "hours": 80
+              "hours": 83
             },
             {
               "number": 1520,
-              "hours": 76
+              "hours": 80
             },
             {
               "number": 1521,
-              "hours": 31
+              "hours": 34
             }
           ]
         }
       ],
-      "top_products": [
-        {
-          "name": "Kézműves táska - Őszi Golden retriever",
-          "quantity": 1,
-          "revenue": 13990
-        }
-      ],
+      "top_products": [],
       "campaigns_by_range": {
         "today": [],
         "yesterday": [],
@@ -63,10 +57,6 @@
       "ads_spend_total": 0,
       "ads_revenue_attributed": 0,
       "revenue_history": [
-        {
-          "date": "2026-11-19",
-          "revenue": 0
-        },
         {
           "date": "2026-11-20",
           "revenue": 15990
@@ -182,6 +172,10 @@
         {
           "date": "2026-12-18",
           "revenue": 13990
+        },
+        {
+          "date": "2026-12-19",
+          "revenue": 0
         }
       ]
     },
