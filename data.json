@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T15:24:52.001Z",
+  "generated_at": "2026-12-18T19:52:45.589Z",
   "eur_huf_rate": 365.68,
   "stores": [
     {
@@ -9,10 +9,10 @@
       "currency": "HUF",
       "active": true,
       "profit_margin_pct": 30,
-      "revenue_today": 0,
-      "revenue_avg7d": 20687.714285714286,
-      "orders_today": 0,
-      "aov": null,
+      "revenue_today": 13990,
+      "revenue_avg7d": 22686.285714285714,
+      "orders_today": 1,
+      "aov": 13990,
       "refunded_today": 0,
       "refund_count_today": 0,
       "avg_fulfillment_hours": null,
@@ -26,28 +26,34 @@
           "examples": [
             {
               "number": 1517,
-              "hours": 101
+              "hours": 106
             },
             {
               "number": 1518,
-              "hours": 77
+              "hours": 82
             },
             {
               "number": 1519,
-              "hours": 75
+              "hours": 80
             },
             {
               "number": 1520,
-              "hours": 72
+              "hours": 76
             },
             {
               "number": 1521,
-              "hours": 27
+              "hours": 31
             }
           ]
         }
       ],
-      "top_products": [],
+      "top_products": [
+        {
+          "name": "Kézműves táska - Őszi Golden retriever",
+          "quantity": 1,
+          "revenue": 13990
+        }
+      ],
       "campaigns_by_range": {
         "today": [],
         "yesterday": [],
@@ -175,7 +181,7 @@
         },
         {
           "date": "2026-12-18",
-          "revenue": 0
+          "revenue": 13990
         }
       ]
     },
