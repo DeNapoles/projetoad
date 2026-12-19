@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T20:35:17.104Z",
+  "generated_at": "2026-12-19T23:25:35.081Z",
   "eur_huf_rate": 365.7,
   "stores": [
     {
@@ -26,27 +26,27 @@
           "examples": [
             {
               "number": 1517,
-              "hours": 130
+              "hours": 133
             },
             {
               "number": 1518,
-              "hours": 106
+              "hours": 109
             },
             {
               "number": 1519,
-              "hours": 104
+              "hours": 107
             },
             {
               "number": 1520,
-              "hours": 101
+              "hours": 104
             },
             {
               "number": 1521,
-              "hours": 56
+              "hours": 59
             },
             {
               "number": 1522,
-              "hours": 28
+              "hours": 31
             }
           ]
         }
@@ -61,10 +61,6 @@
       "ads_spend_total": 0,
       "ads_revenue_attributed": 0,
       "revenue_history": [
-        {
-          "date": "2026-11-20",
-          "revenue": 15990
-        },
         {
           "date": "2026-11-21",
           "revenue": 0
@@ -179,6 +175,10 @@
         },
         {
           "date": "2026-12-19",
+          "revenue": 0
+        },
+        {
+          "date": "2026-12-20",
           "revenue": 0
         }
       ]
