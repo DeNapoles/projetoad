@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T13:50:21.163Z",
+  "generated_at": "2026-12-20T17:57:54.752Z",
   "eur_huf_rate": 365.7,
   "stores": [
     {
@@ -21,32 +21,32 @@
           "type": "unfulfilled_orders",
           "severity": "high",
           "count": 6,
-          "count_severe": 5,
-          "message": "6 encomendas por cumprir (5 há mais de 48h)",
+          "count_severe": 6,
+          "message": "6 encomendas por cumprir (6 há mais de 48h)",
           "examples": [
             {
               "number": 1517,
-              "hours": 148
+              "hours": 152
             },
             {
               "number": 1518,
-              "hours": 124
+              "hours": 128
             },
             {
               "number": 1519,
-              "hours": 122
+              "hours": 126
             },
             {
               "number": 1520,
-              "hours": 118
+              "hours": 122
             },
             {
               "number": 1521,
-              "hours": 73
+              "hours": 77
             },
             {
               "number": 1522,
-              "hours": 45
+              "hours": 50
             }
           ]
         }
